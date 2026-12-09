@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 1 Task 3 | Web Development Learning Guide</title>
+  </head>
+  <body>
+    <header>
+      <h1>Web Development Learning Guide</h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="about.html">About this guide</a></li>
+          <li><a href="#practice-plan">Jump to the practice plan</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Start with HTML</h2>
+        <p>HTML gives a webpage its structure. In this guide, you’ll practice linking pages, adding images, and organizing information into lists and tables.</p>
+
+        <!-- The image path is relative to this page and points to the local images folder. -->
+        <figure>
+          <img src="images/html-workspace.jpg" width="240" height="160"
+               alt="Laptop showing HTML source beside its webpage preview, with a heading, mountain image, and bulleted list">
+          <figcaption>From HTML source to a webpage.</figcaption>
+        </figure>
+
+        <h3>Tools you need</h3>
+        <ul>
+          <li>A text editor to write HTML</li>
+          <li>A web browser to open your pages</li>
+        </ul>
+
+        <h3>Build your first two pages</h3>
+        <ol>
+          <li>Create an <code>index.html</code> file and give the page a heading.</li>
+          <li>
+            Add content to the home page.
+            <!-- The sublist belongs inside the step it describes. -->
+            <ul>
+              <li>Save an image locally and describe it with alternative text.</li>
+              <li>Organize related items into a list.</li>
+            </ul>
+          </li>
+          <li>Create <code>about.html</code> and add a link on each page to the other.</li>
+        </ol>
+      </section>
+
+      <!-- The navigation link above jumps to this section's ID. -->
+      <section id="practice-plan">
+        <h2>Practice Plan</h2>
+        <table>
+          <caption>Three practice sessions for HTML beginners</caption>
+          <thead>
+            <tr>
+              <th scope="col">Session</th>
+              <th scope="col">Topic</th>
+              <th scope="col">Exercise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>Links</td>
+              <td>Connect a home page to an about page.</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>Images and lists</td>
+              <td>Add an image and list the tools needed for a project.</td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>Tables</td>
+              <td>Build a study schedule with column headings.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Learning Resources</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">MDN Learn Web Development</a></li>
+          <li><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">W3C Introduction to Web Accessibility</a></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
