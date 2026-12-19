@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model | CSS Fundamentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-width header-content">
+            <p>CSS Fundamentals</p>
+            <p>Week 02 / Task 02</p>
+        </div>
+    </header>
+
+    <main class="page-width">
+        <section class="introduction" aria-labelledby="page-title">
+            <div>
+                <h1 id="page-title">The CSS box model</h1>
+                <p>Every element takes up space. Follow the four layers from the content out to the margin.</p>
+            </div>
+
+            <figure class="model-figure">
+                <div class="model-stage" aria-hidden="true">
+                    <div class="model-box">
+                        <div class="model-content">Content</div>
+                    </div>
+                </div>
+                <figcaption>
+                    <dl class="layer-key">
+                        <div>
+                            <dt><span class="swatch content-swatch" aria-hidden="true"></span>Content</dt>
+                            <dd>Text or images go here.</dd>
+                        </div>
+                        <div>
+                            <dt><span class="swatch padding-swatch" aria-hidden="true"></span>Padding</dt>
+                            <dd>Space inside the border.</dd>
+                        </div>
+                        <div>
+                            <dt><span class="swatch border-swatch" aria-hidden="true"></span>Border</dt>
+                            <dd>Edge around the padding.</dd>
+                        </div>
+                        <div>
+                            <dt><span class="swatch margin-swatch" aria-hidden="true"></span>Margin</dt>
+                            <dd>Space outside the border.</dd>
+                        </div>
+                    </dl>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="lesson" aria-labelledby="sizing-title">
+            <h2 id="sizing-title">Width and height</h2>
+            <p>Both boxes use a width of <code>160px</code>, a height of <code>80px</code>, <code>16px</code> of padding, and a <code>4px</code> border on each side.</p>
+
+            <div class="example-grid">
+                <article class="example-card">
+                    <h3><code>content-box</code></h3>
+                    <p>Width and height set the size of the content. Padding and border increase the outer size.</p>
+                    <div class="sizing-stage">
+                        <div class="sizing-box content-box-example">
+                            <div class="sizing-content"><span>Content<br>160 × 80 px</span></div>
+                        </div>
+                    </div>
+                    <p class="measurement">Outer size <strong>200 × 120 px</strong></p>
+                </article>
+
+                <article class="example-card">
+                    <h3><code>border-box</code></h3>
+                    <p>Width and height include padding and border, leaving a smaller area for the content.</p>
+                    <div class="sizing-stage">
+                        <div class="sizing-box border-box-example">
+                            <div class="sizing-content"><span>Content<br>120 × 40 px</span></div>
+                        </div>
+                    </div>
+                    <p class="measurement">Outer size <strong>160 × 80 px</strong></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="lesson" aria-labelledby="borders-title">
+            <h2 id="borders-title">Border styles</h2>
+            <p>Each box has a <code>4px</code> border. The <code>border-style</code> property changes how the edge is drawn.</p>
+
+            <ul class="border-examples">
+                <li class="border-sample solid-border"><code>solid</code></li>
+                <li class="border-sample dashed-border"><code>dashed</code></li>
+                <li class="border-sample dotted-border"><code>dotted</code></li>
+                <li class="border-sample double-border"><code>double</code></li>
+            </ul>
+        </section>
+
+        <section class="lesson" aria-labelledby="spacing-title">
+            <h2 id="spacing-title">Padding and margin</h2>
+            <p>Padding adds space around the text. Margin creates the gap between each box and the dotted outline.</p>
+
+            <div class="example-grid">
+                <article class="example-card">
+                    <h3>Smaller spacing</h3>
+                    <p><code>padding: 8px</code> and <code>margin: 8px</code></p>
+                    <div class="spacing-stage">
+                        <div class="spacing-box small-spacing"><span>Same content</span></div>
+                    </div>
+                </article>
+
+                <article class="example-card">
+                    <h3>Larger spacing</h3>
+                    <p><code>padding: 24px</code> and <code>margin: 24px</code></p>
+                    <div class="spacing-stage">
+                        <div class="spacing-box large-spacing"><span>Same content</span></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

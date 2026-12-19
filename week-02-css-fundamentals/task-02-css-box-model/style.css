@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fcfaf6;
+    color: #30251f;
+    font-family: system-ui, sans-serif;
+    line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+p,
+figure,
+dl,
+dd {
+    margin: 0;
+}
+
+h1,
+h2 {
+    font-family: Georgia, serif;
+    line-height: 1.05;
+}
+
+h1 {
+    max-width: 9ch;
+    font-size: clamp(2.75rem, 7vw, 5.5rem);
+    letter-spacing: -0.05em;
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    letter-spacing: -0.03em;
+}
+
+h3 {
+    font-size: 1.125rem;
+}
+
+code {
+    color: #79391f;
+    font-family: ui-monospace, monospace;
+}
+
+.page-width {
+    width: min(100% - 32px, 1080px);
+    margin: 0 auto;
+}
+
+.page-header {
+    border-bottom: 1px solid #e6dbcf;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    padding: 16px 0;
+    color: #79391f;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.introduction {
+    display: grid;
+    gap: 28px;
+    align-items: center;
+    margin: 32px 0 48px;
+    padding: clamp(20px, 5vw, 56px);
+    border: 1px solid #ebd5bf;
+    border-radius: 20px;
+    background-color: #f9eee1;
+}
+
+.introduction p {
+    max-width: 34ch;
+    margin-top: 16px;
+    color: #614b3d;
+}
+
+/* The stage shows through the transparent margin of the inner box. */
+.model-stage {
+    border: 1px dashed #997858;
+    background-color: #f2d9b6;
+}
+
+.model-box {
+    margin: 20px;
+    border: 10px solid #a95132;
+    padding: 20px;
+    background-color: #f3b98b;
+}
+
+.model-content {
+    padding: 18px 4px;
+    background-color: #fff9ef;
+    text-align: center;
+    font-weight: 700;
+}
+
+.layer-key {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 12px;
+    margin-top: 14px;
+    font-size: 0.875rem;
+}
+
+.layer-key dt {
+    font-weight: 700;
+}
+
+.layer-key dd {
+    color: #614b3d;
+}
+
+.swatch {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-right: 6px;
+    border: 1px solid #997858;
+    border-radius: 2px;
+}
+
+.content-swatch {
+    background-color: #fff9ef;
+}
+
+.padding-swatch {
+    background-color: #f3b98b;
+}
+
+.border-swatch {
+    background-color: #a95132;
+}
+
+.margin-swatch {
+    background-color: #f2d9b6;
+}
+
+.lesson {
+    margin-bottom: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #e6dbcf;
+}
+
+.lesson > p {
+    max-width: 70ch;
+    margin-top: 10px;
+    color: #614b3d;
+}
+
+.example-grid,
+.border-examples {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.example-card {
+    min-width: 0;
+    padding: clamp(16px, 3vw, 24px);
+    border: 1px solid #e6dbcf;
+    border-radius: 12px;
+    background-color: #fffdf9;
+}
+
+.example-card p {
+    margin-top: 6px;
+}
+
+.sizing-stage {
+    min-height: 120px;
+    margin: 18px 0 12px;
+}
+
+/* Both examples start with the same declared dimensions and spacing. */
+.sizing-box {
+    width: 160px;
+    height: 80px;
+    padding: 16px;
+    border: 4px solid #a95132;
+    background-color: #f3b98b;
+}
+
+.content-box-example {
+    box-sizing: content-box;
+}
+
+.border-box-example {
+    box-sizing: border-box;
+}
+
+.sizing-content {
+    display: grid;
+    height: 100%;
+    place-items: center;
+    background-color: #fff9ef;
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.measurement {
+    color: #614b3d;
+    font-size: 0.875rem;
+}
+
+.measurement strong {
+    margin-left: 4px;
+    color: #30251f;
+}
+
+.border-examples {
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.border-sample {
+    padding: 14px 8px;
+    border-width: 4px;
+    border-color: #a95132;
+    background-color: #f9eee1;
+    text-align: center;
+}
+
+.solid-border {
+    border-style: solid;
+}
+
+.dashed-border {
+    border-style: dashed;
+}
+
+.dotted-border {
+    border-style: dotted;
+}
+
+.double-border {
+    border-style: double;
+}
+
+.spacing-stage {
+    margin-top: 16px;
+    border: 1px dotted #997858;
+    background-color: #f2d9b6;
+}
+
+.spacing-box {
+    border: 1px solid #a95132;
+    background-color: #f3b98b;
+    text-align: center;
+}
+
+.spacing-box span {
+    display: block;
+    background-color: #fff9ef;
+}
+
+.small-spacing {
+    margin: 8px;
+    padding: 8px;
+}
+
+.large-spacing {
+    margin: 24px;
+    padding: 24px;
+}
+
+/* Start with stacked examples and add columns when there is room. */
+@media (min-width: 600px) {
+    .example-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .border-examples {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 760px) {
+    .introduction {
+        grid-template-columns: 1fr 1.1fr;
+    }
+}
