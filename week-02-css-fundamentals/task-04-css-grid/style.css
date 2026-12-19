@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 1rem;
+    color: #1f2937;
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+section {
+    margin-top: 1.5rem;
+    border-top: 1px solid #cbd5e1;
+}
+
+.demo {
+    display: grid;
+    gap: 0.25rem;
+    max-width: 25rem;
+}
+
+.box {
+    display: grid;
+    place-items: center;
+    min-height: 2.5rem;
+    background-color: #bfdbfe;
+}
+
+.basic-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 3rem 4rem;
+}
+
+.gap-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.span-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.span-columns {
+    grid-column: span 2;
+    background-color: #bbf7d0;
+}
+
+.span-rows {
+    grid-row: span 2;
+    background-color: #fde68a;
+}
+
+.card-grid {
+    display: grid;
+    /* Fit as many 12rem columns as possible, allowing one narrower column. */
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 0.75rem;
+}
+
+.card {
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+}
+
+.card h3,
+.card p {
+    margin: 0;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 | CSS Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Task 4: CSS Grid</h1>
+        <p>Use <code>display: grid</code> to arrange items in rows and columns.</p>
+
+        <section>
+            <h2>Rows and columns</h2>
+            <p><code>grid-template-columns: repeat(3, 1fr)</code> creates three equal columns.</p>
+            <p><code>grid-template-rows: 3rem 4rem</code> makes the second row taller.</p>
+            <div class="demo basic-grid">
+                <div class="box">A</div>
+                <div class="box">B</div>
+                <div class="box">C</div>
+                <div class="box">D</div>
+                <div class="box">E</div>
+                <div class="box">F</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Gap</h2>
+            <p><code>gap: 1rem</code> adds space between rows and columns.</p>
+            <div class="demo gap-grid">
+                <div class="box">A</div>
+                <div class="box">B</div>
+                <div class="box">C</div>
+                <div class="box">D</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Spanning tracks</h2>
+            <p>A uses <code>grid-column: span 2</code>. B uses <code>grid-row: span 2</code>.</p>
+            <div class="demo span-grid">
+                <div class="box span-columns">A</div>
+                <div class="box span-rows">B</div>
+                <div class="box">C</div>
+                <div class="box">D</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Responsive cards</h2>
+            <p>Resize the window to see the grid fit fewer columns as space runs out.</p>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Plan</h3>
+                    <p>Sketch the rows and columns.</p>
+                </article>
+                <article class="card">
+                    <h3>Build</h3>
+                    <p>Place items in the grid.</p>
+                </article>
+                <article class="card">
+                    <h3>Review</h3>
+                    <p>Check the layout at different widths.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
