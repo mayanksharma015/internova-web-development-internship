@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 | CSS Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Task 3: CSS Flexbox</h1>
+        <p>Use <code>display: flex</code> on a container to arrange its direct children.</p>
+
+        <section>
+            <h2>Direction</h2>
+            <h3><code>flex-direction: row</code></h3>
+            <div class="demo row">
+                <span class="box">A</span>
+                <span class="box">B</span>
+                <span class="box">C</span>
+            </div>
+            <h3><code>flex-direction: column</code></h3>
+            <div class="demo column">
+                <span class="box">A</span>
+                <span class="box">B</span>
+                <span class="box">C</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Alignment</h2>
+            <h3><code>justify-content: center</code></h3>
+            <div class="demo justify-center">
+                <span class="box">A</span>
+                <span class="box">B</span>
+            </div>
+            <h3><code>justify-content: space-between</code></h3>
+            <div class="demo justify-between">
+                <span class="box">A</span>
+                <span class="box">B</span>
+            </div>
+            <h3><code>align-items: center</code></h3>
+            <div class="demo tall align-center">
+                <span class="box">A</span>
+                <span class="box">B</span>
+            </div>
+            <h3><code>align-items: flex-end</code></h3>
+            <div class="demo tall align-end">
+                <span class="box">A</span>
+                <span class="box">B</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Spacing and wrapping</h2>
+            <h3><code>gap: 1rem</code></h3>
+            <div class="demo wide-gap">
+                <span class="box">A</span>
+                <span class="box">B</span>
+                <span class="box">C</span>
+            </div>
+            <h3><code>flex-wrap: wrap</code></h3>
+            <div class="demo wrap">
+                <span class="box">A</span>
+                <span class="box">B</span>
+                <span class="box">C</span>
+                <span class="box">D</span>
+                <span class="box">E</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Flexible sizing</h2>
+            <h3><code>flex-grow: 1</code> on B</h3>
+            <div class="demo">
+                <span class="box">A</span>
+                <span class="box highlight grows">B</span>
+            </div>
+            <h3><code>flex-shrink: 0</code> on A and <code>flex-shrink: 1</code> on B</h3>
+            <p>Both start at <code>8rem</code>. In the narrow container, B gets smaller.</p>
+            <div class="demo shrink-demo">
+                <span class="box keeps-width">A</span>
+                <span class="box highlight shrinks">B</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Practical example: Responsive cards</h2>
+            <p>Cards use <code>flex: 1 1 12rem</code> to share space and <code>flex-wrap: wrap</code> to form new rows.</p>
+            <div class="cards">
+                <article class="card">
+                    <h3>Plan</h3>
+                    <p>Sketch the layout.</p>
+                </article>
+                <article class="card">
+                    <h3>Build</h3>
+                    <p>Arrange items with Flexbox.</p>
+                </article>
+                <article class="card">
+                    <h3>Review</h3>
+                    <p>Check the layout at different widths.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
