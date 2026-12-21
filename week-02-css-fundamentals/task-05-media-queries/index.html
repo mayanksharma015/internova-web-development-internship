@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5 | CSS Media Queries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="site-nav" aria-label="Screen sizes">
+            <a href="#mobile">Mobile</a>
+            <a href="#tablet">Tablet</a>
+            <a href="#desktop">Desktop</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Task 5: CSS Media Queries</h1>
+        <p>Resize the window to see the card columns, navigation, heading size, and spacing change.</p>
+
+        <div class="card-grid">
+            <article class="card" id="mobile">
+                <h2>Mobile</h2>
+                <p><strong>Below 600px</strong></p>
+                <p>Cards and navigation links stack vertically.</p>
+            </article>
+            <article class="card" id="tablet">
+                <h2>Tablet</h2>
+                <p><strong>600px to below 900px</strong></p>
+                <p>Cards form two columns and navigation links sit in a row.</p>
+            </article>
+            <article class="card" id="desktop">
+                <h2>Desktop</h2>
+                <p><strong>900px and up</strong></p>
+                <p>Cards form three columns with more space between them.</p>
+            </article>
+        </div>
+    </main>
+</body>
+</html>
