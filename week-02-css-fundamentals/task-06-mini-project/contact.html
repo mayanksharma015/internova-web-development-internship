@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExploreVista | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Explore<span>Vista</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="page-intro">
+      <div class="container">
+        <h1>Plan Your Next Trip</h1>
+        <p>Tell us where you’d like to go and what you have in mind.</p>
+      </div>
+    </header>
+    <div class="container section">
+      <!-- Omit field names so the static GET submission sends no entered values. -->
+      <form class="card contact-form" action="contact.html#demo-note" method="get" aria-describedby="demo-note">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="destination">Preferred destination</label>
+          <select id="destination" required>
+            <option value="">Choose a destination</option>
+            <option>Santorini, Greece</option>
+            <option>Bali, Indonesia</option>
+            <option>Swiss Alps, Switzerland</option>
+            <option>Somewhere else</option>
+            <option>Still deciding</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button class="button" type="submit">Send Inquiry</button>
+        <p class="form-note" id="demo-note">Demo form. Your details are never sent.</p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; ExploreVista Travel Agency</p>
+    </div>
+  </footer>
+</body>
+</html>
