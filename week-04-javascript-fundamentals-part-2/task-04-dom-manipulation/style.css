@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #202a3b;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #202a3b;
+  --muted: #6d7889;
+  --blue: #4768d8;
+  --line: #e7ebf2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at 86% 7%, #e6edff 0, transparent 24rem), #f4f7fb;
+}
+
+.page-shell { width: min(100% - 40px, 780px); margin: 0 auto; padding: 64px 0 34px; }
+.page-header { margin-bottom: 30px; }
+.eyebrow { margin: 0 0 9px; color: var(--blue); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -0.035em; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; }
+.intro { max-width: 570px; margin: 12px 0 0; color: var(--muted); line-height: 1.65; }
+.profile-card, .activities-section { border: 1px solid rgba(224, 230, 240, 0.9); border-radius: 18px; background: rgba(255, 255, 255, 0.95); box-shadow: 0 14px 38px rgba(35, 54, 93, 0.07); }
+.profile-card { padding: 28px; transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease; }
+.profile-card.is-highlighted { border-color: #9aabf4; background: #f1f4ff; transform: translateY(-2px); }
+.profile-topline { display: flex; align-items: center; justify-content: space-between; }
+.avatar { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 16px; background: #e9edff; color: #425ec5; font-family: "Manrope", sans-serif; font-weight: 800; }
+.status-pill { padding: 7px 11px; border-radius: 999px; background: #e8f7ef; color: #278051; font-size: 0.78rem; font-weight: 700; }
+.profile-card h2 { margin: 21px 0 2px; font-size: 1.55rem; }
+.student-subtitle { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.details-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+.detail { display: grid; gap: 5px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #fbfcfe; }
+.detail-label { color: var(--muted); font-size: 0.75rem; }
+.detail strong { font-size: 0.95rem; }
+.profile-message { margin: 20px 0; color: #536073; font-size: 0.9rem; }
+.button-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.button { min-height: 42px; padding: 0 16px; border: 0; border-radius: 10px; font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; transition: transform 150ms ease, background-color 150ms ease; }
+.button:hover, .remove-activity-button:hover { transform: translateY(-1px); }
+.button:focus-visible, .remove-activity-button:focus-visible { outline: 3px solid #9bafff; outline-offset: 2px; }
+.button-primary { background: var(--blue); color: white; }
+.button-primary:hover { background: #3857c2; }
+.button-secondary { border: 1px solid #dfe5f1; background: white; color: #42506a; }
+.button-secondary:hover { background: #f6f8fc; }
+.activities-section { margin-top: 20px; padding: 25px 28px 20px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.section-heading .eyebrow { margin-bottom: 5px; }
+.section-heading h2 { margin: 0; font-size: 1.3rem; }
+.activity-list { display: grid; gap: 0; margin: 14px 0 0; padding: 0; list-style: none; }
+.activity-item { display: flex; align-items: center; gap: 11px; min-height: 49px; border-bottom: 1px solid #eff2f6; color: #475367; font-size: 0.88rem; }
+.activity-dot { flex: 0 0 8px; width: 8px; height: 8px; border-radius: 50%; background: #7c91e8; }
+.activity-item > span:nth-child(2) { flex: 1; }
+.remove-activity-button { padding: 6px 8px; border: 0; border-radius: 7px; background: transparent; color: #788397; font: inherit; font-size: 0.75rem; cursor: pointer; }
+.activity-count { margin: 12px 0 0; color: var(--muted); font-size: 0.77rem; }
+.page-footer { padding: 20px 4px 0; color: #8a94a4; font-size: 0.78rem; text-align: center; }
+
+@media (max-width: 540px) {
+  .page-shell { width: min(100% - 28px, 780px); padding-top: 40px; }
+  .profile-card { padding: 21px; }
+  .details-grid { grid-template-columns: 1fr; gap: 8px; }
+  .detail { grid-template-columns: 1fr auto; align-items: center; padding: 11px 13px; }
+  .activities-section { padding: 21px; }
+  .section-heading { align-items: flex-start; }
+  .section-heading .button { padding: 0 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}

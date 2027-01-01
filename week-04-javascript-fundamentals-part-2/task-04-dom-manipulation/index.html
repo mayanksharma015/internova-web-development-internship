@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A beginner-friendly student page demonstrating JavaScript DOM manipulation." />
+    <title>Student Profile | DOM Manipulation</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <p class="eyebrow">JavaScript Fundamentals · Task 4</p>
+        <h1>Student information</h1>
+        <p class="intro">Explore how JavaScript can find elements and update a webpage while it is running.</p>
+      </header>
+
+      <section class="profile-card" aria-labelledby="student-name">
+        <div class="profile-topline">
+          <span class="avatar" aria-hidden="true">AS</span>
+          <span id="student-status" class="status-pill">Active student</span>
+        </div>
+        <h2 id="student-name">Aarav Sharma</h2>
+        <p class="student-subtitle">Grade 12 · Computer Science</p>
+        <div class="details-grid">
+          <div class="detail"><span class="detail-label">Roll number</span><strong>2041</strong></div>
+          <div class="detail"><span class="detail-label">Age</span><strong>17 years</strong></div>
+          <div class="detail"><span class="detail-label">Current mark</span><strong id="student-mark">86 / 100</strong></div>
+        </div>
+        <p id="profile-message" class="profile-message">Aarav is making steady progress this term.</p>
+        <div class="button-row">
+          <button id="update-profile-button" class="button button-primary" type="button">Update profile</button>
+          <button id="style-profile-button" class="button button-secondary" type="button">Highlight profile</button>
+        </div>
+      </section>
+
+      <section class="activities-section" aria-labelledby="activities-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Learning log</p>
+            <h2 id="activities-heading">Recent activities</h2>
+          </div>
+          <button id="add-activity-button" class="button button-secondary" type="button">Add activity</button>
+        </div>
+        <ul id="activity-list" class="activity-list">
+          <li class="activity-item"><span class="activity-dot" aria-hidden="true"></span><span>Completed a JavaScript practice quiz</span></li>
+          <li class="activity-item"><span class="activity-dot" aria-hidden="true"></span><span>Submitted the arrays assignment</span></li>
+          <li class="activity-item removable-activity"><span class="activity-dot" aria-hidden="true"></span><span>Joined the coding club study group</span><button class="remove-activity-button" type="button" aria-label="Remove coding club study group activity">Remove</button></li>
+        </ul>
+        <p id="activity-count" class="activity-count" aria-live="polite">3 activities</p>
+      </section>
+
+      <footer class="page-footer">Try the buttons to see DOM updates in action.</footer>
+    </main>
+  </body>
+</html>
